@@ -1,0 +1,22 @@
+AI---medical_imaging_challenge/
+# ISIC 2024 dataset
+isic-2024-challenge/train-image/
+isic-2024-challenge/train-image.hdf5
+isic-2024-challenge/test-image.hdf5
+
+# Metadata (optioneel, als jullie deze apart downloaden)
+isic-2024-challenge/train-metadata.csv
+isic-2024-challenge/test-metadata.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+
+# Mac
+.DS_Store
+isic-2024-challenge/
