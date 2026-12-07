@@ -1,7 +1,7 @@
 torch
 torchvision
 pandas
-numpy
+numpy<2
 Pillow
 h5py
 scikit-learn
